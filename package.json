@@ -1,6 +1,6 @@
 {
   "name": "clone-voice",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Browser & Node voice cloning SDK powered by Pocket TTS / ONNX Runtime. Clone any voice from a short audio clip and generate speech — entirely client-side.",
   "type": "module",
   "main": "dist/index.cjs",
@@ -59,8 +59,8 @@
     }
   },
   "devDependencies": {
-    "esbuild": "^0.25.0",
-    "typescript": "^5.8.0"
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
   },
   "scripts": {
     "build": "node build.mjs",
